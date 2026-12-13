@@ -1,0 +1,32 @@
+# Keil MDK 编译产物
+project/Objects/
+project/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.lst
+*.map
+*.lnp
+*.dep
+*.htm
+*.build_log.htm
+*.sct
+
+# Keil 用户界面布局文件（含本机路径，不同人不一样）
+*.uvguix.*
+*.uvguix
+
+# 调试/工程临时文件
+*.pdb
+*.scvd.bak
+JLinkLog.txt
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+.vscode/
+.workbuddy-ai/
+__pycache__/
